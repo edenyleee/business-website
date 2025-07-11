@@ -1,33 +1,36 @@
 import graphClient from "./graphClient";
 
-export const sendMail = async () => {
-  await graphClient.api('/users/edenlee@macon-tech.com/sendMail').post({
+export interface ContactForm {
+  fullName: string;
+  company?: string;
+  email: string;
+  phone?: string;
+  message: string;
+}
+
+export const sendMail = async (formData: ContactForm) => {
+  await graphClient.api('/users/contact@macon-tech.com/sendMail').post({
     message: {
-      subject: '9/9/2018: concert',
+      subject: `New Contact Form Submission from ${formData.fullName}`,
       body: {
-        contentType: 'HTML',
-        content: 'The group represents Nevada.',
+        contentType: "HTML",
+        content: `
+          <p><strong>Full Name:</strong> ${formData.fullName}</p>
+          <p><strong>Company:</strong> ${formData.company || "N/A"}</p>
+          <p><strong>Email:</strong> ${formData.email}</p>
+          <p><strong>Phone:</strong> ${formData.phone || "N/A"}</p>
+          <p><strong>Message:</strong><br/>${formData.message}</p>
+        `,
       },
       toRecipients: [
         {
           emailAddress: {
-            address: 'AlexW@contoso.com',
+            address: "edenlee@macon-tech.com",
           },
-        },
-      ],
-      internetMessageHeaders: [
-        {
-          name: 'x-custom-header-group-name',
-          value: 'Nevada',
-        },
-        {
-          name: 'x-custom-header-group-id',
-          value: 'NV001',
         },
       ],
     },
   });
 
   console.log("Email sent.");
-  
 };

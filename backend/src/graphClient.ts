@@ -24,3 +24,11 @@ const authProvider = new TokenCredentialAuthenticationProvider(credential, {
 const graphClient = Client.initWithMiddleware({ authProvider: authProvider });
 
 export default graphClient;
+
+export interface ContactForm {
+  fullName: string;
+  company?: string;
+  email: string;
+  phone?: string;
+  message: string;
+};

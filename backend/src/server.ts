@@ -2,6 +2,7 @@ import express, { Request, Response } from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
 import { sendMail } from './sendMail';
+import { ContactForm } from './graphClient'; 
 
 dotenv.config();
 
@@ -10,14 +11,6 @@ const PORT = 5174;
 
 app.use(cors());
 app.use(express.json());
-
-interface ContactForm {
-  fullName: string;
-  company?: string;
-  email: string;
-  phone?: string;
-  message: string;
-}
 
 app.post('/api/contact', (req: Request, res: Response) => {
   const data: ContactForm = req.body;
@@ -28,8 +21,10 @@ app.post('/api/contact', (req: Request, res: Response) => {
 });
 
 app.post('/api/send-mail', async(req: Request, res: Response) => {
+  const data: ContactForm = req.body;
+
   try {
-    await sendMail();
+    await sendMail(data);
     res.status(200).json({ message: 'Email sent successfully'});
   } catch (error) {
     console.error('Error sending email:', error);
