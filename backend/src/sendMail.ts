@@ -1,15 +1,13 @@
-import graphClient from "./graphClient";
+import graphClient, { ContactForm } from "./graphClient";
+import dotenv from 'dotenv';
 
-export interface ContactForm {
-  fullName: string;
-  company?: string;
-  email: string;
-  phone?: string;
-  message: string;
-}
+dotenv.config();
+
+const RECIPIENT = process.env.RECIPIENT_EMAIL;
+const SENDER = process.env.SENDER_EMAIL;
 
 export const sendMail = async (formData: ContactForm) => {
-  await graphClient.api('/users/contact@macon-tech.com/sendMail').post({
+  await graphClient.api(`/users/${SENDER}/sendMail`).post({
     message: {
       subject: `New Contact Form Submission from ${formData.fullName}`,
       body: {
@@ -25,7 +23,7 @@ export const sendMail = async (formData: ContactForm) => {
       toRecipients: [
         {
           emailAddress: {
-            address: "edenlee@macon-tech.com",
+            address: RECIPIENT,
           },
         },
       ],

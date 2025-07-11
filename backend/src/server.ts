@@ -12,6 +12,7 @@ const PORT = 5174;
 app.use(cors());
 app.use(express.json());
 
+/*
 app.post('/api/contact', (req: Request, res: Response) => {
   const data: ContactForm = req.body;
 
@@ -19,8 +20,9 @@ app.post('/api/contact', (req: Request, res: Response) => {
 
   res.status(200).json({ message: 'Contact form received successfully' });
 });
+*/
 
-app.post('/api/send-mail', async(req: Request, res: Response) => {
+app.post('/api/contact', async(req: Request, res: Response) => {
   const data: ContactForm = req.body;
 
   try {
