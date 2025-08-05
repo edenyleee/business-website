@@ -3,6 +3,7 @@ import cors from 'cors';
 import dotenv from 'dotenv';
 import { sendMail } from './sendMail';
 import { ContactForm } from './graphClient'; 
+import { handlePost } from './turnstile';
 
 dotenv.config();
 
@@ -31,6 +32,17 @@ app.post('/api/contact', async(req: Request, res: Response) => {
   } catch (error) {
     console.error('Error sending email:', error);
     res.status(500).json({ message: 'Failed to send email', error});
+  }
+});
+
+app.post('/api/verify-turnstile', async(req: Request, res: Response) => {
+  try {
+    await handlePost(req, res);
+    res.status(200).json({ message: 'Capcha sent successfully'});
+    console.log("Capcha successful");
+  } catch (error) {
+    console.error('Error sending capcha:', error);
+    res.status(500).json({ message: 'Failed to send capcha', error});
   }
 });
 

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Widget from "../components/Widget";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -9,6 +10,7 @@ const Contact = () => {
     message: "",
   });
 
+  const [captchaToken, setCaptchaToken] = useState<string | null>(null);
   const [statusMessage, setStatusMessage] = useState("");
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -20,6 +22,11 @@ const Contact = () => {
 
   const submitForm = async (e: React.FormEvent) => {
     e.preventDefault();
+
+    if (!captchaToken) {
+      setStatusMessage("Please complete the CAPTCHA before submitting.");
+      return;
+    }
 
     try {
       const response = await fetch("http://localhost:5174/api/contact", {
@@ -39,6 +46,7 @@ const Contact = () => {
           phone: "",
           message: "",
         });
+        setCaptchaToken(null);
       } else {
         setStatusMessage("Something went wrong. Please try again.");
       }
@@ -122,9 +130,14 @@ const Contact = () => {
           />
         </label>
 
+        <Widget onVerify={setCaptchaToken} />
+
         <button
           type="submit"
-          className="bg-[#f87246] text-white font-semibold py-3 rounded hover:bg-[#e05f3f] transition-colors"
+          disabled={!captchaToken}
+          className={`bg-[#f87246] text-white font-semibold py-3 rounded transition-colors ${
+            captchaToken ? "hover:bg-[#e05f3f]" : "opacity-50 cursor-not-allowed"
+          }`}
         >
           Send Message
         </button>
