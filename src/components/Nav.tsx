@@ -5,7 +5,7 @@ const scrollToTop = () => {
 };
 
 const Nav = () => (
-  <nav className="w-full bg-white p-4 fixed top-0 left-0 z-50">
+  <nav className="w-full bg-white p-4 fixed top-0 left-0 z-50 shadow-md">
     <div className="max-container flex justify-between items-center">
       <Link to="/" className="flex items-center gap-2" onClick={scrollToTop}>
         <img

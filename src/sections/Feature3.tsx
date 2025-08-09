@@ -6,7 +6,7 @@ const Feature3 = () => {
     >
       <div className="w-1/2 flex flex-col justify-center text-left">
         <h2 className="text-4xl font-palanquin font-bold mb-6">
-          <span style={{ color: '#f87246' }}>Why Macon Tech</span>
+          <span style={{ color: '#f87246' }}>Why Macon Tech?</span>
         </h2>
         <ul
           className="space-y-6 text-neutral-700 font-montserrat"

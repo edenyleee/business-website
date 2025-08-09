@@ -10,7 +10,7 @@ const Feature1 = () => {
           <img
             src="/home.webp"
             alt="Feature Illustration"
-            className="max-w-full max-h-[400px] object-contain"
+            className="max-w-full max-h-[400px] object-contain rounded-lg shadow-lg"
           />
         </div>
 
