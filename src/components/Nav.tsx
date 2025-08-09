@@ -1,20 +1,47 @@
 import { Link } from "react-router-dom";
 
+const scrollToTop = () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+};
+
 const Nav = () => (
-  <nav className="w-full bg-white shadow-md p-4 fixed top-0 left-0 z-50">
+  <nav className="w-full bg-white p-4 fixed top-0 left-0 z-50">
     <div className="max-container flex justify-between items-center">
-      <Link to="/" style={{ color: "rgb(248, 114, 70)" }} className="text-2xl font-bold">
-        Macon Tech
+      <Link to="/" className="flex items-center gap-2" onClick={scrollToTop}>
+        <img
+          src="/MT_Logo.png"
+          alt="Macon Tech Logo"
+          className="h-8 w-8 relative top-[2px]"
+        />
+        <span className="text-2xl font-bold text-black">Macon Tech</span>
       </Link>
       <ul className="flex gap-8 text-lg font-montserrat">
         <li>
-          <Link to="/">Home</Link>
+          <Link
+            to="/"
+            className="text-[rgb(248,114,70)]"
+            onClick={scrollToTop}
+          >
+            Home
+          </Link>
         </li>
         <li>
-          <Link to="/services">Services</Link>
+          <Link
+            to="/services"
+            className="text-[rgb(248,114,70)]"
+            onClick={scrollToTop}
+          >
+            Services
+          </Link>
         </li>
         <li>
-          <Link to="/contact">Contact Us</Link>
+          <Link
+            to="/contact"
+            className="text-[rgb(248,114,70)]"
+            onClick={scrollToTop}
+          >
+            Contact Us
+          </Link>
         </li>
       </ul>
     </div>
