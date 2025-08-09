@@ -8,7 +8,7 @@ const Feature1 = () => {
 
         <div className="w-1/2 flex justify-center">
           <img
-            src="/home.webp"
+            src="/home image.webp"
             alt="Feature Illustration"
             className="max-w-full max-h-[400px] object-contain rounded-lg shadow-lg"
           />
@@ -16,8 +16,7 @@ const Feature1 = () => {
 
         <div className="w-1/2 flex flex-col gap-5 text-left ml-auto pl-8">
           <h2 className="text-3xl font-palanquin font-bold">
-            Your Partner in{" "}
-            <span style={{ color: "#f87246" }}>Innovation and Growth</span>
+            <span style={{ color: "#f87246" }}>Your Partner in Innovation and Growth</span>
           </h2>
           <p className="lg:max-w-lg mt-2 font-montserrat text-neutral-600">
             At <span style={{ color: "rgb(248,114,70)" }}>Macon Tech</span>, we

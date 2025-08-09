@@ -16,7 +16,7 @@ const Hero = () => {
             <h1 className="text-3xl md:text-4xl font-bold font-palanquin leading-tight">
               Unlock Your Business Potential with Transformative Software Solutions
             </h1>
-            <p className="mt-6 text-base md:text-lg font-medium">
+            <p className="mt-6 text-base  md:text-lg font-medium">
               We are your strategic partner in digital transformation.
             </p>
 

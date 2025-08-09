@@ -25,7 +25,7 @@ const Feature2 = () => {
           className="font-palanquin font-bold mb-4"
           style={{ fontSize: "1.75rem", color: "rgb(248,114,70)" }}
         >
-          Macon Tech's Expertise
+          Transforming your Business with:
         </h2>
         <p className="text-neutral-600 font-montserrat max-w-3xl mb-16 text-lg">
           From a seamless Epicor implementation to a powerful{" "}

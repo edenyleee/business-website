@@ -20,7 +20,7 @@ const Nav = () => (
           <Link
             to="/"
             className="text-[rgb(248,114,70)]"
-            onClick={scrollToTop}
+              onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
           >
             Home
           </Link>
@@ -29,7 +29,7 @@ const Nav = () => (
           <Link
             to="/services"
             className="text-[rgb(248,114,70)]"
-            onClick={scrollToTop}
+              onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
           >
             Services
           </Link>
@@ -38,7 +38,7 @@ const Nav = () => (
           <Link
             to="/contact"
             className="text-[rgb(248,114,70)]"
-            onClick={scrollToTop}
+              onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
           >
             Contact Us
           </Link>
