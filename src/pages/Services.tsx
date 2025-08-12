@@ -257,14 +257,12 @@ const Services = () => {
         </article>
       </section>
 
-      {/* New Think Microsoft 365 Section */}
  <section
   id="think-microsoft-365"
   className="max-container max-sm:mt-6 mb-12 pl-12 pt-8"
 >
   <div className="flex flex-col items-center text-center gap-8">
 
-    {/* Text on top */}
     <div className="max-w-xl">
       <h2 className="text-3xl font-palanquin font-bold text-[#f87246] mb-4">
         Think Microsoft 365, Think Macon Tech
@@ -274,7 +272,6 @@ const Services = () => {
       </p>
     </div>
 
-    {/* Image below text */}
     <div className="w-full flex justify-center">
       <img
         src="/microsoft_icons.png"
@@ -292,7 +289,6 @@ const Services = () => {
 >
   <div className="flex items-center gap-1">
 
-    {/* Image on left */}
     <div className="w-1/2 flex justify-center">
       <img
         src="/mc-365.webp"
@@ -301,7 +297,6 @@ const Services = () => {
       />
     </div>
 
-    {/* Text on right - centered vertically and horizontally */}
     <div className="w-[45%] flex flex-col justify-center items-center text-center ml-2 px-2">
       <h2 className="text-2xl font-palanquin font-bold text-[#f87246] mb-2">
         Microsoft 365, Dynamics 365, & AI Integration 

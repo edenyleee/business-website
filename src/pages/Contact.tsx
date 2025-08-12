@@ -1,11 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import Widget from "../components/Widget";
 
-import FacebookIcon from "../assets/facebook.svg";
-import TwitterIcon from "../assets/twitter.svg";
-import InstagramIcon from "../assets/instagram.svg";
-import LinkedinIcon from "../assets/linkedin.svg";
-
 const Contact = () => {
   const [formData, setFormData] = useState({
     fullName: "",
@@ -197,20 +192,7 @@ const Contact = () => {
             </div>
           </div>
 
-          <div className="flex gap-6 pl-9">
-            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
-              <img src={FacebookIcon} alt="Facebook" className="h-8 w-8" />
-            </a>
-            <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer">
-              <img src={TwitterIcon} alt="Twitter" className="h-8 w-8" />
-            </a>
-            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
-              <img src={InstagramIcon} alt="Instagram" className="h-8 w-8" />
-            </a>
-            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
-              <img src={LinkedinIcon} alt="LinkedIn" className="h-8 w-8" />
-            </a>
-          </div>
+
         </div>
 
         <div className="w-1/2" />
