@@ -1,24 +1,25 @@
 import { Link } from "react-router-dom";
 
 const Footer = () => {
-
   const scrollToTopInstant = () => {
     window.scrollTo({ top: 0, behavior: "auto" });
   };
 
   return (
     <footer className="bg-[#f87246] text-white py-12 px-6">
-      <div className="max-container mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-8 md:gap-0">
-        <div className="md:w-1/3">
-          <h2 className="text-3xl font-bold mb-2">Macon Tech</h2>
-          <p className="text-sm md:text-base leading-relaxed whitespace-nowrap">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-10">
+        {/* replace company text */}
+        <div className="md:w-1/3 text-left">
+          <h2 className="text-2xl md:text-3xl font-bold mb-3">Macon Tech</h2>
+          <p className="text-sm md:text-base leading-relaxed md:whitespace-nowrap">
             Empowering digital transformation through modern ERP and business solutions
           </p>
         </div>
 
-        <nav className="md:w-1/3">
+        {/* Quick Links */}
+        <nav className="md:w-1/3 text-left">
           <h3 className="text-lg font-semibold mb-3">Quick Links</h3>
-          <ul className="flex flex-col space-y-3">
+          <ul className="flex flex-col space-y-2 md:space-y-3">
             <li>
               <Link
                 to="/"
@@ -50,7 +51,8 @@ const Footer = () => {
         </nav>
       </div>
 
-      <div className="mt-10 border-t border-white/30 pt-6 text-center text-sm text-white/80">
+      {/* copyright at bottom */}
+      <div className="mt-10 border-t border-white/30 pt-6 text-center text-xs md:text-sm text-white/80">
         &copy; {new Date().getFullYear()} Macon Tech. All rights reserved.
       </div>
     </footer>

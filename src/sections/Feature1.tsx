@@ -1,25 +1,33 @@
+{/* First section after orange semicircle */}
 const Feature1 = () => {
   return (
     <section
       id="feature1"
-      className="max-container max-sm:mt-12 mb-12 pl-12 pt-20"
+      className="max-container px-6 md:px-12 pt-16 md:pt-20 mb-12"
     >
-      <div className="flex justify-between items-center">
-
-        <div className="w-1/2 flex justify-center">
+      <div className="flex flex-col md:flex-row justify-between items-center gap-10">
+        {/* Left Image Section */}
+        <div className="w-full md:w-1/2 flex justify-center">
           <img
-            src="/home image.webp"
-            alt="Feature Illustration"
-            className="max-w-full max-h-[400px] object-contain rounded-lg shadow-lg"
+            src="/home_image.webp" // replace image
+            alt="Feature Image"
+            className="max-w-full max-h-[300px] sm:max-h-[350px] md:max-h-[400px] object-contain rounded-lg shadow-lg"
           />
         </div>
 
-        <div className="w-1/2 flex flex-col gap-5 text-left ml-auto pl-8">
-          <h2 className="text-3xl font-palanquin font-bold">
-            <span style={{ color: "#f87246" }}>Your Partner in Innovation and Growth</span>
+        {/* Right Text Section */}
+        <div className="w-full md:w-1/2 flex flex-col gap-5 text-center md:text-left md:pl-8">
+        {/* replace heading */}
+          <h2 className="text-2xl sm:text-3xl font-palanquin font-bold leading-snug">
+            <span style={{ color: "#f87246" }}>
+              Your Partner in Innovation and Growth
+            </span>
           </h2>
-          <p className="lg:max-w-lg mt-2 font-montserrat text-neutral-600">
-            At <span style={{ color: "rgb(248,114,70)" }}>Macon Tech</span>, we
+
+          {/* replace 1st paragraph of text */}
+          <p className="mt-2 font-montserrat text-sm sm:text-base text-neutral-600 lg:max-w-lg">
+            At{" "}
+            <span style={{ color: "rgb(248,114,70)" }}>Macon Tech</span>, we
             believe{" "}
             <span style={{ color: "rgb(248,114,70)" }}>technology</span> should
             be a catalyst for growth, not a source of frustration. Our team of
@@ -27,7 +35,9 @@ const Feature1 = () => {
             understand your unique business challenges and craft tailored
             software solutions.
           </p>
-          <p className="lg:max-w-lg mt-2 font-montserrat text-neutral-600">
+
+          {/* replace 2nd paragraph of text */}
+          <p className="mt-2 font-montserrat text-sm sm:text-base text-neutral-600 lg:max-w-lg">
             We’re not just implementing technology; we’re building a{" "}
             <span style={{ color: "rgb(248,114,70)" }}>foundation </span>
             for your future, ensuring your systems are integrated, scalable, and
@@ -38,9 +48,10 @@ const Feature1 = () => {
             operations.
           </p>
 
+          {/* button to contact us page */}
           <a
             href="/contact"
-            className="mt-4 inline-block bg-[rgb(248,114,70)] text-white font-semibold py-3 px-6 rounded-lg shadow-lg hover:bg-[rgb(230,100,55)] transition duration-300 w-fit"
+            className="mt-4 inline-block bg-[rgb(248,114,70)] text-white font-semibold py-2.5 sm:py-3 px-5 sm:px-6 rounded-lg shadow-lg hover:bg-[rgb(230,100,55)] transition duration-300 w-[250px] mx-auto md:mx-0"
           >
             Talk to our experts today!
           </a>
