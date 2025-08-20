@@ -27,7 +27,7 @@ const diagramData: DiagramItem[] = [
     title: "Microsoft-Focused Solutions",
     content: (
       <div className="font-montserrat text-neutral-800 max-w-3xl mx-auto px-4 md:px-8">
-        <p className="mb-4 font-bold text-[#f87246] text-xl md:text-2xl">
+        <p className="mb-4 font-bold text-[#f1592a] text-xl md:text-2xl">
           Transform Your Business with Microsoft Technology
         </p>
         <p className="mb-4">
@@ -120,7 +120,7 @@ const Services: React.FC = () => {
       >
         <div className="flex flex-col md:flex-row w-full">
           {/* Orange text left */}
-          <div className="w-full md:w-3/5 bg-[#f87246] flex items-center rounded-tr-[80px] rounded-br-[80px] md:rounded-tr-[150px] md:rounded-br-[150px] p-6 md:p-12">
+          <div className="w-full md:w-3/5 bg-[#f1592a] flex items-center rounded-tr-[80px] rounded-br-[80px] md:rounded-tr-[150px] md:rounded-br-[150px] p-6 md:p-12">
             <div className="mx-auto md:ml-8 flex flex-col justify-center text-center md:text-left max-w-xl">
               <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-4 text-white leading-snug">
                 Comprehensive Solutions
@@ -173,7 +173,7 @@ const Services: React.FC = () => {
               onClick={() => setSelectedIndex(idx)}
               className={`text-left p-4 rounded transition-colors ${
                 idx === selectedIndex
-                  ? "bg-[#f87246] text-white font-semibold shadow-lg"
+                  ? "bg-[#f1592a] text-white font-semibold shadow-lg"
                   : "bg-gray-100 hover:bg-gray-200"
               }`}
             >
@@ -199,7 +199,7 @@ const Services: React.FC = () => {
           </div>
 
           <div className="w-full md:w-[45%] flex flex-col justify-center text-center md:text-left px-2">
-            <h2 className="text-2xl md:text-3xl font-palanquin font-bold text-[#f87246] mb-4">
+            <h2 className="text-2xl md:text-3xl font-palanquin font-bold text-[#f1592a] mb-4">
               Microsoft 365, Dynamics 365, & AI Integration
             </h2>
             <div className="text-neutral-700 font-montserrat space-y-4 leading-relaxed">
@@ -208,14 +208,14 @@ const Services: React.FC = () => {
                 integrated across all your systems.
               </p>
               <p>
-                <span className="font-bold text-[#f87246] block mb-2">
+                <span className="font-bold text-[#f1592a] block mb-2">
                   Unified Data Platform:
                 </span>
                 We build a unified data platform using{" "}
                 <span className="font-bold">Microsoft Fabric</span>.
               </p>
               <p>
-                <span className="font-bold text-[#f87246] block mb-2">
+                <span className="font-bold text-[#f1592a] block mb-2">
                   AI-Powered Insights in your Workflow:
                 </span>
                 Imagine an AI-powered system that analyzes customer behavior and

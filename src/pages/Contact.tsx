@@ -48,7 +48,7 @@ const Contact = () => {
     <main className="relative min-h-screen px-4 sm:px-8 py-20 bg-gray-50 overflow-x-hidden">
       {/* replace heading and subheading */}
       <div className="max-container text-center mb-12 max-w-3xl mx-auto pt-10">
-        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6 text-[#f87246]">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6 text-[#f1592a]">
           Let's Build the Right Solution Together
         </h1>
         <p className="font-montserrat text-base sm:text-lg text-neutral-600">
@@ -59,7 +59,7 @@ const Contact = () => {
       {/* Orange Sidebar + Contact Form */}
       <div className="max-container flex flex-col md:flex-row items-stretch gap-8">
         {/* Orange Sidebar */}
-        <div className="bg-[#f87246] flex flex-col justify-start p-6 sm:p-8 md:p-10 text-white w-full md:w-1/2 rounded-lg shadow-lg">
+        <div className="bg-[#f1592a] flex flex-col justify-start p-6 sm:p-8 md:p-10 text-white w-full md:w-1/2 rounded-lg shadow-lg">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-6 sm:mb-8">Connect with Us</h2>
           <div className="space-y-6 text-base sm:text-lg">
             <div>
@@ -175,7 +175,7 @@ const Contact = () => {
             <button
               type="submit"
               disabled={!captchaToken}
-              className={`bg-[#f87246] text-white font-semibold py-2 sm:py-3 rounded transition-colors ${
+              className={`bg-[#f1592a] text-white font-semibold py-2 sm:py-3 rounded transition-colors ${
                 captchaToken ? "hover:bg-[#e05f3f]" : "opacity-50 cursor-not-allowed"
               }`}
             >

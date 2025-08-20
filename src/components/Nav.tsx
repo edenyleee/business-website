@@ -24,7 +24,7 @@ const Nav = () => {
           <li>
             <Link
               to="/"
-              className="text-[rgb(248,114,70)] hover:opacity-80 transition"
+              className="text-[#f1592a] hover:opacity-80 transition"
               onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
             >
               Home
@@ -33,7 +33,7 @@ const Nav = () => {
           <li>
             <Link
               to="/services"
-              className="text-[rgb(248,114,70)] hover:opacity-80 transition"
+              className="text-[#f1592a] hover:opacity-80 transition"
               onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
             >
               Services
@@ -42,7 +42,7 @@ const Nav = () => {
           <li>
             <Link
               to="/contact"
-              className="text-[rgb(248,114,70)] hover:opacity-80 transition"
+              className="text-[#f1592a] hover:opacity-80 transition"
               onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
             >
               Contact Us
@@ -65,7 +65,7 @@ const Nav = () => {
         <div className="md:hidden bg-white shadow-md mt-2 p-4 flex flex-col gap-4 text-lg font-montserrat">
           <Link
             to="/"
-            className="text-[rgb(248,114,70)]"
+            className="text-[#f1592a]"
             onClick={() => {
               setMenuOpen(false);
               window.scrollTo({ top: 0, behavior: "auto" });
@@ -75,7 +75,7 @@ const Nav = () => {
           </Link>
           <Link
             to="/services"
-            className="text-[rgb(248,114,70)]"
+            className="text-[#f1592a]"
             onClick={() => {
               setMenuOpen(false);
               window.scrollTo({ top: 0, behavior: "auto" });
@@ -85,7 +85,7 @@ const Nav = () => {
           </Link>
           <Link
             to="/contact"
-            className="text-[rgb(248,114,70)]"
+            className="text-[#f1592a]"
             onClick={() => {
               setMenuOpen(false);
               window.scrollTo({ top: 0, behavior: "auto" });

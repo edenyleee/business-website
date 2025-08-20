@@ -33,7 +33,7 @@ const Feature3 = () => {
       >
         {/* replace text */}
         <div className="w-full md:w-1/2 flex flex-col justify-center text-left">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-palanquin font-bold mb-6 text-[#f87246]">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-palanquin font-bold mb-6 text-[#f1592a]">
             Why Macon Tech?
           </h2>
           <ul className="space-y-6 text-neutral-700 font-montserrat">
@@ -46,7 +46,7 @@ const Feature3 = () => {
               const [firstWord, ...rest] = text.split(" — ");
               return (
                 <li key={idx} className="flex items-start">
-                  <span className="flex-shrink-0 mr-3 mt-1 text-[#f87246] text-xl">
+                  <span className="flex-shrink-0 mr-3 mt-1 text-[#f1592a] text-xl">
                     ✓
                   </span>
                   <span>
@@ -70,7 +70,7 @@ const Feature3 = () => {
 
       {/* case studies */}
       <section className="max-w-7xl mx-auto px-6 sm:px-8 mb-16">
-        <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#f87246] mb-6 text-center">
+        <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#f1592a] mb-6 text-center">
           Case Studies
         </h2>
 
@@ -80,7 +80,7 @@ const Feature3 = () => {
               key={idx}
               className="bg-white shadow-md rounded-lg p-6 sm:p-8 border border-gray-200 max-w-4xl mx-auto"
             >
-              <h3 className="text-xl sm:text-2xl font-semibold mb-4 text-[#f87246]">
+              <h3 className="text-xl sm:text-2xl font-semibold mb-4 text-[#f1592a]">
                 Case Study: {title}
               </h3>
 
@@ -113,12 +113,12 @@ const Feature3 = () => {
       <section className="max-w-7xl mx-auto px-6 sm:px-8 mb-16 text-center">
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-6">
           <span className="text-black">Real-World Results. </span>
-          <span className="text-[#f87246]">Measurable Impact.</span>
+          <span className="text-[#f1592a]">Measurable Impact.</span>
         </h2>
 
         <Link
           to="/contact"
-          className="inline-block bg-[#f87246] px-6 py-3 rounded-lg font-semibold text-white hover:bg-[#e66437] transition w-[250px] text-center"
+          className="inline-block bg-[#f1592a] px-6 py-3 rounded-lg font-semibold text-white hover:bg-[#e66437] transition w-[250px] text-center"
           onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
         >
           Partner with Macon Tech

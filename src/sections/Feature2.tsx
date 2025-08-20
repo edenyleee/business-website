@@ -26,7 +26,7 @@ const Feature2 = () => {
         {/* replace heading */}
         <h2
           className="font-palanquin font-bold mb-4 text-2xl sm:text-3xl"
-          style={{ color: "rgb(248,114,70)" }}
+          style={{ color: "#f1592a" }}
         >
           Transforming your Business with:
         </h2>
@@ -34,18 +34,18 @@ const Feature2 = () => {
         {/* replace subheading*/}
         <p className="text-neutral-600 font-montserrat max-w-3xl mb-12 sm:mb-16 text-base sm:text-lg">
           From a seamless Epicor implementation to a powerful{" "}
-          <span style={{ color: "rgb(248,114,70)" }}>Microsoft Power Platform</span>{" "}
+          <span style={{ color: "#f1592a" }}>Microsoft Power Platform</span>{" "}
           solution, we build the systems that drive your success and future-proof your business.
         </p>
 
         {/* Grid Layout */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[rgb(248,114,70)] w-full">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#f1592a] w-full">
           {features.map((feature, index) => (
             <div
               key={index}
               className="flex flex-col justify-center items-center text-center px-6 py-10 min-h-[200px]"
             >
-              <span className="text-lg sm:text-xl font-bold text-[rgb(248,114,70)]">
+              <span className="text-lg sm:text-xl font-bold text-[#f1592a]">
                 {feature.title}
               </span>
               <p className="mt-3 sm:mt-4 text-sm sm:text-base font-medium text-gray-700">

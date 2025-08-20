@@ -4,7 +4,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="w-full flex flex-col md:flex-row bg-[rgb(248,114,70)] text-white px-6 md:px-16 pt-16 md:pt-0 min-h-[70vh] md:min-h-screen"
+      className="w-full flex flex-col md:flex-row bg-[#f1592a] text-white px-6 md:px-16 pt-16 md:pt-0 min-h-[70vh] md:min-h-screen"
       style={{
         // adjusting curve whether desktop or mobile
         borderTopRightRadius: "30% 60%",
@@ -24,7 +24,7 @@ const Hero = () => {
           <Link
             to="/contact"
             className="inline-block mt-6 sm:mt-8 bg-white px-5 sm:px-6 py-2 sm:py-3 rounded font-semibold transition hover:scale-105"
-            style={{ color: "rgb(248,114,70)" }}
+            style={{ color: "#f1592a" }}
           >
             Schedule a Free Consultation
           </Link>
@@ -34,7 +34,7 @@ const Hero = () => {
       {/* Right Image */}
       <div className="w-full md:w-1/2 flex items-center justify-center mt-6 md:mt-8">
         <img
-          src="/hero.png" // replace image
+          src="/Frame.svg" // replace image
           alt="Home Image"
           className="w-[80%] sm:w-[70%] md:w-[85%] max-h-[300px] sm:max-h-[450px] md:max-h-[700px] object-contain"
           style={{ filter: "drop-shadow(0 0 5px rgba(0,0,0,0.5))" }}

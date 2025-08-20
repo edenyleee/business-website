@@ -19,7 +19,7 @@ const Feature1 = () => {
         <div className="w-full md:w-1/2 flex flex-col gap-5 text-center md:text-left md:pl-8">
         {/* replace heading */}
           <h2 className="text-2xl sm:text-3xl font-palanquin font-bold leading-snug">
-            <span style={{ color: "#f87246" }}>
+            <span style={{ color: "#f1592a" }}>
               Your Partner in Innovation and Growth
             </span>
           </h2>
@@ -27,9 +27,9 @@ const Feature1 = () => {
           {/* replace 1st paragraph of text */}
           <p className="mt-2 font-montserrat text-sm sm:text-base text-neutral-600 lg:max-w-lg">
             At{" "}
-            <span style={{ color: "rgb(248,114,70)" }}>Macon Tech</span>, we
+            <span style={{ color: "#f1592a" }}>Macon Tech</span>, we
             believe{" "}
-            <span style={{ color: "rgb(248,114,70)" }}>technology</span> should
+            <span style={{ color: "#f1592a" }}>technology</span> should
             be a catalyst for growth, not a source of frustration. Our team of
             expert consultants and solutions architects partners with you to
             understand your unique business challenges and craft tailored
@@ -39,11 +39,11 @@ const Feature1 = () => {
           {/* replace 2nd paragraph of text */}
           <p className="mt-2 font-montserrat text-sm sm:text-base text-neutral-600 lg:max-w-lg">
             We’re not just implementing technology; we’re building a{" "}
-            <span style={{ color: "rgb(248,114,70)" }}>foundation </span>
+            <span style={{ color: "#f1592a" }}>foundation </span>
             for your future, ensuring your systems are integrated, scalable, and
             secure. Our commitment to excellence is reflected in every project
             we undertake, from optimizing a complex{" "}
-            <span style={{ color: "rgb(248,114,70)" }}>ERP system</span> to
+            <span style={{ color: "#f1592a" }}>ERP system</span> to
             developing a custom application that streamlines your daily
             operations.
           </p>
@@ -51,7 +51,7 @@ const Feature1 = () => {
           {/* button to contact us page */}
           <a
             href="/contact"
-            className="mt-4 inline-block bg-[rgb(248,114,70)] text-white font-semibold py-2.5 sm:py-3 px-5 sm:px-6 rounded-lg shadow-lg hover:bg-[rgb(230,100,55)] transition duration-300 w-[250px] mx-auto md:mx-0"
+            className="mt-4 inline-block bg-[#f1592a] text-white font-semibold py-2.5 sm:py-3 px-5 sm:px-6 rounded-lg shadow-lg hover:bg-[rgb(230,100,55)] transition duration-300 w-[250px] mx-auto md:mx-0"
           >
             Talk to our experts today!
           </a>
